@@ -1,7 +1,7 @@
 # Building psOff modules using VSCode
 
 > [!WARNING]
-> This guide assuming that you have all the Vulkan/MSVC/Clang stuff installed. If you don't have it follow [the first two steps here](https://github.com/igor725/psOff_public/wiki/Building-psOff-from-scratch) and then return to this guide.
+> This guide assuming that you have all the Vulkan/MSVC/Clang stuff installed. If you don't have it follow [the first two steps here](https://github.com/SysRay/psOff_public/wiki/Building-psOff-from-scratch) and then return to this guide.
 
 ## Preparing the environment
 
@@ -17,3 +17,4 @@ Now you'll see the sidebar with all the recommended extensions, you should insta
 
 ![WindowsSandboxClient_2024-03-31_18-53-44](https://github.com/igor725/psOff_public/assets/40758030/f26d29ef-6d83-4dcd-9b6d-54a123f1730f)
 
+It is recommended to restart the VSCode after you finish installing all the recommended extensions.
